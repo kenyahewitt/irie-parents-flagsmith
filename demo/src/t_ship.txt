@@ -1,0 +1,10 @@
+$ python3 scripts/experiment.py status
+{"id": 1732, "name": "Hero: classic vs story_first", "status": "running"}
+
+$ python3 scripts/ship_winner.py story_first
+Refusing: pass the winner and --yes after a human has read the results.
+
+# Only after the rule says "ship" and a human approves (NOT run in this demo):
+$ python3 scripts/ship_winner.py story_first --yes
+  → POST /experiments/1732/complete/ {"rollout_decision":"variant"}
+  → parent_hero serves story_first to everyone. Same flag, no redeploy.

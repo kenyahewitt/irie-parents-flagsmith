@@ -1,0 +1,40 @@
+:root{--bg:#fffaf0;--ink:#1f2340;--muted:#5b6080;--card:#fff;--accent:#ff7a1a;--accent2:#16a34a;--sky:#e0f2fe;--r:20px}
+*{box-sizing:border-box}body{margin:0;font-family:"Nunito","Trebuchet MS",system-ui,sans-serif;background:var(--bg);color:var(--ink);transition:background .4s,color .4s}
+main{max-width:1060px;margin:0 auto;padding:20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:6px 0 18px}
+.logo{font-weight:900;font-size:28px;letter-spacing:.5px;color:var(--accent)}.logo span{color:var(--accent2)}
+nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-weight:700}
+.hero{background:linear-gradient(135deg,#fff3c4,#ffd6e7 55%,#d6f5ff);border-radius:32px;padding:44px;box-shadow:0 10px 30px #0001}
+.eyebrow{text-transform:uppercase;font-weight:800;letter-spacing:1.5px;color:var(--accent);margin:0 0 8px;font-size:13px}
+h1{font-size:44px;line-height:1.08;margin:0 0 14px;max-width:760px}
+.lede{font-size:19px;color:var(--muted);max-width:640px}
+.ctas{margin-top:24px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;border:0;border-radius:999px;padding:14px 26px;font-weight:800;font-size:17px;cursor:pointer;text-decoration:none;font-family:inherit}
+.btn.primary{background:var(--accent);color:#fff;box-shadow:0 6px 0 #c95300}.btn.primary:active{transform:translateY(3px);box-shadow:0 3px 0 #c95300}
+.btn.ghost{background:#fff;color:var(--ink)}
+.crew{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:22px 0}
+.crewcard{background:#fff;border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:4px;border-top:6px solid var(--c)}
+.crewcard .blob{width:54px;height:54px;border-radius:46% 54% 40% 60%;background:var(--c);margin-bottom:6px;animation:bob 2.4s ease-in-out infinite}
+.crewcard:nth-child(2) .blob{animation-delay:.3s}.crewcard:nth-child(3) .blob{animation-delay:.6s}.crewcard:nth-child(4) .blob{animation-delay:.9s}
+@keyframes bob{50%{transform:translateY(-8px) rotate(4deg)}}
+.crewcard span{color:var(--muted);font-size:14px}
+.player{display:flex;align-items:center;gap:16px;background:#1f2340;color:#fff;border-radius:var(--r);padding:16px;flex-wrap:wrap}
+.playbtn{width:64px;height:64px;border-radius:50%;border:0;background:var(--accent);color:#fff;font-size:26px;cursor:pointer}
+.ptext{display:flex;flex-direction:column}.ptext span{opacity:.75}
+.yt{width:100%;aspect-ratio:16/9;border:0;border-radius:14px;margin-top:12px}
+.shelf,.alerts{margin-top:30px;background:var(--card);border-radius:28px;padding:28px}
+.list li{margin:8px 0}.list small{color:var(--muted)}
+.row{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
+.card{text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:4px}.card img{width:100%;border-radius:14px;aspect-ratio:16/9;object-fit:cover;background:var(--sky)}
+.card small{color:var(--muted)}.pill{background:var(--accent2);color:#fff;border-radius:999px;padding:2px 10px;font-size:12px;vertical-align:middle}
+.alerts form{display:flex;gap:10px;flex-wrap:wrap}.alerts input{flex:1;min-width:220px;padding:14px 18px;border-radius:999px;border:2px solid #e5e7eb;font-size:16px;font-family:inherit}
+.fine{color:var(--muted);font-size:13px}
+footer{text-align:center;color:var(--muted);padding:30px 0}
+.bedtime{--bg:#151a33;--ink:#eef0ff;--muted:#a5abd6;--card:#1f2547;--accent:#f4b860}
+.bedtime .hero{background:linear-gradient(135deg,#232b55,#2d2357 60%,#1b3a4f)}.bedtime .btn.primary{box-shadow:0 6px 0 #a87420;color:#1b1b2f}
+.bedtime .crewcard{background:#262d57}.bedtime .btn.ghost{background:#2d3566;color:#eef0ff}
+.bedtime-note{background:#262d57;color:#f4b860;padding:10px 16px;border-radius:14px;margin-bottom:14px;font-weight:700}
+.inspector{position:fixed;right:14px;bottom:14px;background:#111827ee;color:#e5e7eb;font:12px/1.5 ui-monospace,monospace;padding:12px 14px;border-radius:12px;max-width:340px;box-shadow:0 8px 30px #0005}
+.inspector table{border-collapse:collapse;margin:6px 0}.inspector td{padding:1px 8px 1px 0}.inspector code{color:#93c5fd}
+@media(max-width:760px){.crew{grid-template-columns:repeat(2,1fr)}h1{font-size:32px}.hero{padding:26px}}
+a{color:#2563eb}.bedtime a{color:#f4b860}

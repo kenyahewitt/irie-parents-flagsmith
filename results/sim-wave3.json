@@ -1,0 +1,31 @@
+{
+ "simulated": true,
+ "run": "mwp822fi",
+ "N": 3300,
+ "planted": {
+  "classic": {
+   "subscribe": 0.05,
+   "previewMean": 0.35,
+   "alerts": 0.03
+  },
+  "story_first": {
+   "subscribe": 0.066,
+   "previewMean": 0.9,
+   "alerts": 0.03
+  }
+ },
+ "observedBySimulator": {
+  "story_first": {
+   "parents": 1651,
+   "subscribe": 106,
+   "previews": 1465,
+   "alerts": 53
+  },
+  "classic": {
+   "parents": 1649,
+   "subscribe": 106,
+   "previews": 579,
+   "alerts": 45
+  }
+ }
+}

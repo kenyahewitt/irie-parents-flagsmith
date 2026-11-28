@@ -1,0 +1,10 @@
+$ python3 scripts/kill_switch.py off        # publishes a new feature version (v2 versioning)
+alerts_signup_form in Development: OFF
+
+# headless Chrome, same parent, reloading the page:
+before    {"variant":"classic"}  alerts form present: true
+after 3s  {"variant":"classic"}  alerts form present: false
+
+$ python3 scripts/kill_switch.py on
+alerts_signup_form in Development: ON
+restored  {"variant":"classic"}  alerts form present: true

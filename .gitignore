@@ -1,0 +1,17 @@
+node_modules/
+# secrets: never commit
+*.env
+.env*
+*.key
+*.pem
+secrets/
+**/flagsmith_cloud*
+# rebuildable
+demo/slides/
+demo/src/verify.json
+*.log
+.DS_Store
+# internal deploy notes, live-site mirror and review screenshots stay local (not part of the public entry)
+netlify-stage/*
+!netlify-stage/site/
+!netlify-stage/netlify/

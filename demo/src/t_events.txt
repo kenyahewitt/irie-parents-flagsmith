@@ -1,0 +1,13 @@
+# Browser SDK → same-origin proxy → Flagsmith events API
+POST /fs/events/v1/events 202
+{"events":[{"event":"$flag_exposure","feature_name":"parent_hero","identifier":"evtest-1",
+            "value":"control","traits":{"local_hour":14,"simulated":true},
+            "metadata":{"experiment_id":1732,"sdk_version":"12.5.0"}},
+           {"event":"subscribe_click","identifier":"evtest-1", ...}]}
+
+$ node scripts/simulate.mjs 1200          # SIMULATED parents, Development environment only
+{"simulated":true,"N":1200,"observedBySimulator":{
+  "classic":     {"parents":599,"subscribe":32,"previews":197,"alerts":17},
+  "story_first": {"parents":601,"subscribe":35,"previews":534,"alerts":14}}}
+
+# Flagsmith Cloud counted: classic 601 (599 + 2 browser tests), story_first 601. Exact match.

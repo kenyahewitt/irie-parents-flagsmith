@@ -1,0 +1,23 @@
+{
+  "name": "irie-parents-flagsmith",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IRIE Kids TV parent landing page: shipped behind Flagsmith flags, hero A/B tested with Flagsmith Experimentation (Flagsmith Cloud).",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node server.mjs",
+    "simulate": "node scripts/simulate.mjs 3000",
+    "simulate:browser": "node scripts/browser_sim.mjs 60",
+    "shots": "node scripts/shots.mjs"
+  },
+  "dependencies": {
+    "@flagsmith/flagsmith": "^12.5.0",
+    "@flagsmith/nodejs": "^9.4.0",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "esbuild": "*",
+    "puppeteer-core": "*"
+  }
+}

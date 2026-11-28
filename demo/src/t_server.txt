@@ -1,0 +1,9 @@
+$ curl -s "127.0.0.1:5180/api/server-flags?pid=check-1&hour=21"     # server-side env key, @flagsmith/nodejs
+{"identity":"check-1","local_hour":21,"evaluatedWith":"server-side key",
+ "flags":{"parent_hero":{"enabled":true,"value":"classic"},"alerts_signup_form":{"enabled":true},
+          "episode_shelf_v2":{"enabled":true},"bedtime_mode":{"enabled":true}}}
+
+# 200 distinct identities at 2 PM, evaluated by Flagsmith Cloud:
+parent_hero        classic 105 | story_first 95        (configured 50/50)
+episode_shelf_v2   on for 50 / 200 = 25%                 (segment shelf_rollout_25pct)
+bedtime_mode       on for 0 at 2 PM, on at 9 PM          (segment evening_visitors)

@@ -1,0 +1,31 @@
+{
+ "simulated": true,
+ "run": "mx0n5aag",
+ "N": 1200,
+ "planted": {
+  "classic": {
+   "subscribe": 0.05,
+   "previewMean": 0.35,
+   "alerts": 0.03
+  },
+  "story_first": {
+   "subscribe": 0.066,
+   "previewMean": 0.9,
+   "alerts": 0.03
+  }
+ },
+ "observedBySimulator": {
+  "story_first": {
+   "parents": 601,
+   "subscribe": 35,
+   "previews": 534,
+   "alerts": 14
+  },
+  "classic": {
+   "parents": 599,
+   "subscribe": 32,
+   "previews": 197,
+   "alerts": 17
+  }
+ }
+}

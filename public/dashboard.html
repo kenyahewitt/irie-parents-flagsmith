@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hero experiment · results</title><link rel="stylesheet" href="/dashboard.css"></head><body>
+<main>
+  <div id="banner"></div>
+  <h1>Which hero gets more parents to subscribe?</h1>
+  <p id="hyp" class="hyp"></p>
+  <section class="verdict" id="verdict"></section>
+  <section class="grid" id="metrics"></section>
+  <section class="card"><h2>Is the split fair? (SRM)</h2><div id="srm"></div></section>
+  <section class="card"><h2>Enough data yet?</h2><div id="power"></div></section>
+  <section class="card"><h2>Ship the winner</h2><p>Flagsmith holds both versions behind <code>parent_hero</code>. When a human approves, one command completes the experiment and rolls the winner to 100% with the same flag, no redeploy:</p>
+    <pre>python3 scripts/ship_winner.py &lt;winner&gt; --yes</pre></section>
+  <p class="foot">Results are computed by Flagsmith Experimentation (Bayesian engine on Flagsmith Cloud, events in the managed Flagsmith warehouse; Development environment). The "independent check" column is a Beta-Binomial Monte Carlo done in this page from the same counts. <button id="refresh">Ask Flagsmith to recompute</button> <span id="asof"></span></p>
+</main>
+<script src="/dashboard.js"></script></body></html>

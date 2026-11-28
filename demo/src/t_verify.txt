@@ -1,0 +1,23 @@
+$ python3 scripts/verify_cloud.py      # Flagsmith Cloud Admin API, project 'Irie Parents'
+
+flags:    parent_hero (multivariate), alerts_signup_form (standard), episode_shelf_v2 (standard), bedtime_mode (standard)
+segment:  shelf_rollout_25pct  PERCENTAGE_SPLIT 25
+segment:  evening_visitors     local_hour GREATER_THAN_INCLUSIVE 19 OR local_hour LESS_THAN 6
+
+[Development]
+  parent_hero          default=on story_first 50% | experiment rollout=on story_first 50%
+  alerts_signup_form   default=on
+  episode_shelf_v2     default=off | segment:shelf_rollout_25pct=on
+  bedtime_mode         default=off | segment:evening_visitors=on
+  experiment #1732 'Hero: classic vs story_first' status=running
+    metrics: Parent subscribe rate (increase), Episode previews played (increase), Alerts sign-up rate (not_decrease)
+    warehouse: flagsmith (managed)
+
+[Production]
+  parent_hero          default=on story_first 50% | experiment rollout=on story_first 50%
+  alerts_signup_form   default=on
+  episode_shelf_v2     default=off | segment:shelf_rollout_25pct=on
+  bedtime_mode         default=off | segment:evening_visitors=on
+  experiment #1733 'Hero: classic vs story_first' status=created
+    metrics: Parent subscribe rate (increase), Episode previews played (increase), Alerts sign-up rate (not_decrease)
+    warehouse: flagsmith (managed)

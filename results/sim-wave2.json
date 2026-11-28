@@ -1,0 +1,31 @@
+{
+ "simulated": true,
+ "run": "mwp7vcyv",
+ "N": 4000,
+ "planted": {
+  "classic": {
+   "subscribe": 0.05,
+   "previewMean": 0.35,
+   "alerts": 0.03
+  },
+  "story_first": {
+   "subscribe": 0.066,
+   "previewMean": 0.9,
+   "alerts": 0.03
+  }
+ },
+ "observedBySimulator": {
+  "classic": {
+   "parents": 1963,
+   "subscribe": 94,
+   "previews": 698,
+   "alerts": 60
+  },
+  "story_first": {
+   "parents": 2037,
+   "subscribe": 118,
+   "previews": 1827,
+   "alerts": 60
+  }
+ }
+}
