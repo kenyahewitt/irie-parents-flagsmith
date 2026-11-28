@@ -1,4 +1,4 @@
-# Toggle Wars submission: DRAFT (do not submit without Devon's yes)
+# Toggle Wars submission: Irie Parents: Show, Don't Tell
 
 **Track:** 01, Test Something Real
 **Project name:** Irie Parents: Show, Don't Tell
@@ -6,7 +6,8 @@
 them the show instead of describing it, and used Flagsmith flags and Flagsmith Experimentation
 to test it instead of guessing.
 
-**Repo:** <public GitHub URL, after Devon approves making it public> · **Demo video:** <YouTube/Loom URL, after Devon approves and uploads>
+**Repo:** https://github.com/kenyahewitt/irie-parents-flagsmith · **Demo video:** https://youtu.be/wdjTva4ou5Y (unlisted)
+**Live page:** https://irie-kids-tv.netlify.app/parents/
 
 ## Problem
 IRIE Kids TV makes original cartoons for ages 1–11. Parents decide in seconds whether a kids'
@@ -48,7 +49,7 @@ parent. Guardrail: alerts sign-up rate must not decrease. Decision rule, set in 
 - Earlier self-hosted run at the planned size, 10,360 simulated parents: previews +156% (100%),
   subscribe +10.9% (95% interval −6.7% to +28.5%, 88.8% chance to win). By our rule that is
   "no clear winner", so we did not ship it.
-<If real parents visit before the deadline, their Production results go here.>
+- Production experiment started Nov 28; no real results yet.
 
 ## How Flagsmith fits
 Flags ship the features safely: kill switch, rollout and targeting. Experimentation decides

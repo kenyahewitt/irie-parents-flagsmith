@@ -4,7 +4,7 @@ A parent-facing landing page for **IRIE Kids TV** (original cartoons for kids). 
 decision on the page is a Flagsmith flag, and the hero is an **A/B test run with Flagsmith
 Experimentation on Flagsmith Cloud** (free plan, managed Flagsmith warehouse).
 
-> **Data status (Nov 28, 2026):** no real parents have visited yet. Every number in this repo
+> **Data status (Nov 28, 2026):** no real parents have visited yet (the Production experiment started Nov 28). Every number in this repo
 > comes from **SIMULATED parents** (`scripts/simulate.mjs`, `scripts/browser_sim.mjs`) sent to
 > the Flagsmith Cloud **Development** environment. The simulation proves the flags, the event
 > pipeline and the stats work end to end. It is **not** a real-world result. The **Production**
@@ -149,13 +149,19 @@ Never committed, never printed:
 
 `.gitignore` excludes `*.key`, `*.env`, `.env*` and `secrets/`.
 
-## Going real (needs Devon's approval)
+## Live (Nov 28, 2026)
 
-1. Deploy the staged parents page (`netlify-stage/`) to irie-kids-tv.netlify.app/parents/ with the
-   **Production** environment key, and start the Production experiment (`experiment.py start Production`).
-2. Route real parent traffic to it, e.g. from the channel's About/description link.
-3. Run to the planned sample size (or as far as real traffic allows), then report the result,
-   including "no clear winner yet" if that's what happens.
+* The parents page is live at https://irie-kids-tv.netlify.app/parents/ (`noindex`). A Netlify Function
+  evaluates flags server-side with the **Production** server-side key and records exposures and clicks.
+  The browser never gets a Flagsmith key.
+* The **Production** experiment (#1733) was started Nov 28, 2026. **No real results yet**: there is no
+  traffic source, so real conclusions have to wait for real parents. Everything in "Results so far" is simulated.
+* Demo video (unlisted): https://youtu.be/wdjTva4ou5Y
+* Rollback: set `IRIE_PARENTS_ENABLED=false` in Netlify and redeploy (page shows classic, no tracking), or
+  turn off `parent_hero` in Flagsmith.
+
+Next: route real parent traffic to the page (e.g. from the channel's About link), run to the planned
+sample size, and report the result, including "no clear winner yet" if that's what happens.
 
 ## Kid-safety notes
 Parent-facing page. No ads, no tracking beyond first-party experiment events tied to a random
